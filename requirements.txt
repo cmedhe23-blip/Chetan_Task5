@@ -1,0 +1,23 @@
+# Task 5: Autocomplete & Autocorrect System - Python Dependencies
+
+# Core Data Science Libraries
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Natural Language Processing
+nltk>=3.8.1
+
+# Spell Checking
+pyspellchecker>=0.7.2
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Jupyter Environment
+jupyter>=1.0.0
+notebook>=6.5.0
+ipykernel>=6.20.0
+
+# Utilities
+scipy>=1.10.0
